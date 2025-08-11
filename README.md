@@ -13,7 +13,7 @@ A modern, professional PHP & MySQL web application for managing posts. Features 
 ## Setup Instructions
 1. **Clone the repository:**
    ```
-   git clone <your-repo-url>
+   git clone https://github.com/niska223/post-management-system
    ```
 2. **Database:**
    - Import `posts_table.sql` into your MySQL database.
