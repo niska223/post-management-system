@@ -1,0 +1,61 @@
+body {
+    background-color: #fff0f6;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #ff6fcb 0%, #ffb6ea 100%) !important;
+}
+
+.navbar .nav-link, .navbar .navbar-brand {
+    color: #fff !important;
+}
+
+.btn-primary, .btn-info, .btn-outline-primary {
+    background: #ff6fcb;
+    border-color: #ff6fcb;
+}
+
+.btn-primary:hover, .btn-info:hover, .btn-outline-primary:hover {
+    background: #ffb6ea;
+    border-color: #ffb6ea;
+}
+
+.btn-outline-info {
+    color: #ff6fcb;
+    border-color: #ff6fcb;
+}
+
+.btn-outline-info:hover {
+    background: #ff6fcb;
+    color: #fff;
+    border-color: #ff6fcb;
+}
+
+.card, .list-group-item {
+    border-radius: 0.75rem;
+    border: 1px solid #ffe0f0;
+    box-shadow: 0 2px 8px rgba(255,111,203,0.06);
+}
+
+.card-title, .fw-bold {
+    color: #d72660;
+}
+
+.footer {
+    background: linear-gradient(90deg, #ffe0f0 0%, #fff0f6 100%);
+    color: #d72660;
+}
+
+a, .text-primary {
+    color: #d72660 !important;
+}
+
+.hero-section {
+    background: linear-gradient(90deg, #ff6fcb 0%, #ffb6ea 100%) !important;
+    color: #fff !important;
+}
+
+::-webkit-input-placeholder { color: #ff6fcb; }
+::-moz-placeholder { color: #ff6fcb; }
+:-ms-input-placeholder { color: #ff6fcb; }
+::placeholder { color: #ff6fcb; }
